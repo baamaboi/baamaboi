@@ -1,21 +1,31 @@
-# baamaboi 
-![Visitor](https://visitor-badge.laobi.icu/badge?page_id=baamaboi.repoName) [![GitHub followers](https://img.shields.io/github/followers/baamaboi.svg?style=social&label=Follow)](https://github.com/baamaboi?tab=followers)<br/>
+# Samarjeet Singh Kashyap 
 
+![Visitor](https://visitor-badge.laobi.icu/badge?page_id=baamaboi.repoName)
+[![GitHub followers](https://img.shields.io/github/followers/baamaboi.svg?style=social&label=Follow)](https://github.com/baamaboi?tab=followers)<br/>
 
-<img align="right" width=300px alt="Unicorn" src="https://media.tenor.com/I3RjM4xQO0kAAAAi/monitors-typing.gif" />
+<img align="right" width="300px" alt="Unicorn" src="https://media.tenor.com/I3RjM4xQO0kAAAAi/monitors-typing.gif" /> 
 
-## About me
+## 🚀 About Me 
 
-I am a senior year student at Electrical Engineering Department, NIT Hamirpur. Python, Javascript, and C/C++ are the programming languages I am good at. I am all about getting better at what I know and learning anything I find useful and interesting.**
-- 🌱 I’m currently learning ...
-  - REST
-  - Docker
--  I’m looking forward to collaborate on open source projects.
-- Outside tech, 📖 I love to play games (FPS and RPG), 🎵 listen to music, and 🍤  food.
-- 📫 Reach out to me at: <a href="mailto:samarjeetkashyap@outlook.com">samarjeetkashyap@outlook.com</a>
+I am a **Senior Software Development Engineer**  with a focus on architecting scalable software solutions, distributed ETL pipelines, and high-throughput data processing systems.
 
+- 💻 **Technical Stack**: 
+    - **Languages**: Python, Java (Java SE 21), JavaScript, Rust
+    - **Frameworks**: Spring Boot, Django, Flask, React, Celery, JPA, SQLAlchemy 
+    - **Infrastructure/Tools**: AWS, Docker, PostgreSQL, OracleDB, Redis, Git, Gradle 
+    - **Architecture**: Microservices, OpenAPI 3, ETL Pipelines, TDD, SOLID Principles 
+- 📜 **Certifications**:
+    - **Oracle Certified Professional**: Java SE 21 Developer.
+- 🎓 **Education**: Bachelor of Technology from **National Institute of Technology Hamirpur**.
 
-<!--
-![My github status](https://github-readme-stats.vercel.app/api?username=baamaboi&show_icons=true&include_all_commits=true)-->
+---
 
----------------------------------------------------------------------------------------------------------------------
+## 🎮 Beyond Tech
+- 📖 I love to play games (**FPS and RPG**).
+- 🎵 Listening to music.
+- 🍤 Food enthusiast.
+
+## 📫 Connect with me:
+- 📧 Email: [samarjeetkashyap@outlook.com](mailto:samarjeetkashyap@outlook.com) 
+- 💼 LinkedIn: [linkedin.com/in/baamaboi](https://linkedin.com/in/baamaboi) 
+- 🌐 Portfolio/GitHub: [github.com/baamaboi](https://github.com/baamaboi)
