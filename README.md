@@ -7,15 +7,16 @@
 
 ## 🚀 About Me 
 
-I am a **Senior Software Development Engineer**  with a focus on architecting scalable software solutions, distributed ETL pipelines, and high-throughput data processing systems.
+I am an **SDE II** with a focus on architecting scalable software solutions, distributed ETL pipelines, high-throughput data processing systems, and applied AI services such as RAG and agentic analytics.
 
 - 💻 **Technical Stack**: 
-    - **Languages**: Python, Java (Java SE 21), JavaScript, Rust
-    - **Frameworks**: Spring Boot, Django, Flask, React, Celery, JPA, SQLAlchemy 
-    - **Infrastructure/Tools**: AWS, Docker, PostgreSQL, OracleDB, Redis, Git, Gradle 
-    - **Architecture**: Microservices, OpenAPI 3, ETL Pipelines, TDD, SOLID Principles 
+    - **Languages**: Python, Java (Java SE 21), TypeScript, Rust, SQL
+    - **Frameworks & AI**: FastAPI, Spring Boot, Django, React, Celery, SQLAlchemy, LangChain, PydanticAI
+    - **Data & Systems**: PostgreSQL, Oracle, PGVector, Redis, Pandas, ETL Pipelines, RAG & Agentic AI
+    - **Cloud & DevOps**: AWS, Docker, CI/CD, Jenkins, Git
+- 🛠️ **Projects**: [**pyrust-xlsxwriter**](https://github.com/baamaboi/pyrust-xlsxwriter) (Python, Rust, PyO3)
 - 📜 **Certifications**:
-    - **Oracle Certified Professional**: Java SE 21 Developer.
+    - Oracle Certified Professional: Java SE 21 Developer.
 - 🎓 **Education**: Bachelor of Technology from **National Institute of Technology Hamirpur**.
 
 ---
